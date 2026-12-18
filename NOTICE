@@ -1,0 +1,11 @@
+Trailhead Nav
+Copyright 2026 Michael D. Dorsey (globalwiz / pro.globalwiz.trailhead)
+
+This product bundles and depends on:
+  - osmdroid (org.osmdroid) — Apache License 2.0, © osmdroid contributors
+  - OpenStreetMap map data & tiles — © OpenStreetMap contributors (ODbL / ODbL data;
+    tile usage per OSMF policy; attribution displayed in-app)
+  - AndroidX libraries — Apache License 2.0, © The Android Open Source Project
+  - Built with the Android Auto App Library (androidx.car.app)
+
+"Respects OSM tile policy" is a feature, not a comment. Keep it true.
